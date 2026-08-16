@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-04-18T23:46:26Z",
+  "generated_at": "2026-08-16T12:28:55Z",
   "model": "claude-haiku-4-5-20251001",
   "teams": [
     {
@@ -8,16 +8,13 @@
         "Aerospace"
       ],
       "homepage": "https://www.ubcaerodesign.com/",
-      "recruitment_url": "https://www.ubcaerodesign.com/recruitment",
+      "recruitment_url": "https://ubcaerodesign.com/recruitment#process",
       "status": "closed",
-      "status_detail": "APPLICATIONS ARE CURRENTLY CLOSED. Next recruitment cycle begins in August 2026.",
+      "status_detail": "Applications are Currently Closed. Next recruitment cycle begins in August 2026.",
       "timeline": "August 2026",
-      "roles": [
-        "Technical team members",
-        "Administrative team members"
-      ],
+      "roles": [],
       "application_link": "",
-      "summary": "UBC AeroDesign is currently closed to applications and will reopen recruitment in August 2026. The team welcomes all UBC undergraduate and graduate students to apply for technical and administrative positions working on remotely-piloted aircraft and autonomous drone projects."
+      "summary": "UBC AeroDesign is not currently accepting applications. The next recruitment cycle will begin in August 2026."
     },
     {
       "name": "AgroBot",
@@ -48,7 +45,7 @@
         "Outreach"
       ],
       "application_link": "",
-      "summary": "AgroBot recruitment is currently closed, with updates expected in early May. Interested candidates can email ubcagrobot@gmail.com for questions and should check back for the next recruitment cycle."
+      "summary": "AgroBot recruitment is currently closed but will reopen in early May. The team is seeking members across 14 specialized sub-teams focused on sustainable agriculture robotics and hydroponic systems."
     },
     {
       "name": "Baja",
@@ -73,12 +70,12 @@
       ],
       "homepage": "https://ubcbiot.com/",
       "recruitment_url": "https://ubcbiot.com/recruitment/",
-      "status": "unknown",
-      "status_detail": "",
+      "status": "closed",
+      "status_detail": "Applications For The 2025/26 Cycle Are Now Closed.",
       "timeline": "September",
       "roles": [],
       "application_link": "",
-      "summary": "The recruitment page contains general information about the team and sponsorship opportunities but does not explicitly state whether recruitment is currently open or provide specific application details. Prospective members should contact ubcbiot@gmail.com or visit the recruitment section for more information."
+      "summary": "BIoT is not currently accepting applications for the 2025/26 cycle. The team recruits annually in September and welcomes students from all backgrounds interested in brewing, bioengineering, and computer science to join their 30-40 person team."
     },
     {
       "name": "Biomedical Engineering Student Team",
@@ -152,8 +149,8 @@
       "status_detail": "Recruitment is closed. Keep an eye out for our recruitment announcements in August!",
       "timeline": "August",
       "roles": [],
-      "application_link": "https://docs.google.com/forms/d/e/1FAIpQLSdjaNwoK1HRnR2nVvBnmz7QVOGFO645sRKX9eGezvZ7gDmXpg/viewform",
-      "summary": "Concrete Canoe recruitment is currently closed, but they invite interested students to watch for announcements in August. You can also find the team at their booth during Imagine Day."
+      "application_link": "",
+      "summary": "Concrete Canoe recruitment is currently closed. The team invites interested students to watch for recruitment announcements in August or find them at their booth during Imagine Day."
     },
     {
       "name": "Concrete Toboggan",
@@ -192,11 +189,11 @@
       "homepage": "https://www.formulaubc.com/",
       "recruitment_url": "https://www.formulaubc.com/join-the-team",
       "status": "unknown",
-      "status_detail": "Online application opens the weekend before UBC Imagine day and remains open for about two weeks",
-      "timeline": "End of August through middle of September",
+      "status_detail": "Application Opening Soon! - indicates applications not yet open",
+      "timeline": "Mid-September",
       "roles": [],
       "application_link": "",
-      "summary": "Formula UBC recruits new members annually from late August through mid-September via an online application that opens around UBC Imagine Day. The team accepts students from all undergraduate and graduate programs and reviews applications on a rolling basis for interviews."
+      "summary": "Formula UBC is preparing to open applications for their Formula SAE racing team, likely around mid-September. Interested candidates should follow their Instagram page (@formula.ubc) for updates on when applications become available."
     },
     {
       "name": "Mars Colony",
@@ -220,18 +217,12 @@
       ],
       "homepage": "https://openrobotics.ca/",
       "recruitment_url": "https://openrobotics.ca/join",
-      "status": "open",
-      "status_detail": "Open Positions listed with 'Apply Now' buttons for multiple roles",
+      "status": "closed",
+      "status_detail": "No Open Positions Currently. We don't have any open positions at the moment, but check back soon!",
       "timeline": "September and first half of January",
-      "roles": [
-        "Software Member",
-        "Software DevOps",
-        "Firmware Member",
-        "Mechanical Member",
-        "Graphics Designer"
-      ],
-      "application_link": "https://docs.google.com/forms/d/e/1FAIpQLScb8jppAFr8eEqc4t3kIfBsWGvnMAiBFBTZjfE7-DlBATWnNA/viewform?usp=header",
-      "summary": "Open Robotics is actively recruiting across software, firmware, mechanical, and design roles with 128 total positions available. Applications are accepted via a Google Form with recruitment cycles in September and January."
+      "roles": [],
+      "application_link": "",
+      "summary": "Open Robotics is not currently accepting applications. They encourage prospective members to check back soon, with recruitment typically happening in September and early January."
     },
     {
       "name": "Orbit",
@@ -246,7 +237,7 @@
       "timeline": "Next term (start of school term)",
       "roles": [],
       "application_link": "",
-      "summary": "UBC Orbit's current recruitment cycle has concluded and applications are no longer being accepted. Prospective members should check back at the start of the next school term for new openings in their engineering and operations subsystems."
+      "summary": "UBC Orbit's recruitment for the current term has concluded and applications are no longer being accepted. Interested students should check back at the start of the next school term for new openings in their engineering and operations subsystems."
     },
     {
       "name": "Rapid",
@@ -259,16 +250,16 @@
       "recruitment_url": "https://ubc-rapid.com/#/join-us",
       "status": "closed",
       "status_detail": "The applications for 2025/26 are now closed",
-      "timeline": "September (based on directory hint of September 17)",
+      "timeline": "September 17",
       "roles": [
         "CAD Modelling",
         "Printer Repair",
         "3D Printing Orders",
-        "Service Sub-team Members",
-        "Project Sub-team Members"
+        "Service Sub-team Member",
+        "Project Sub-team Member"
       ],
       "application_link": "",
-      "summary": "UBC Rapid's applications for 2025/26 are currently closed. They recruit members for CAD modelling, 3D printer repair, and printing services, with new members attending workshops to learn prototyping basics before joining service or project sub-teams."
+      "summary": "UBC Rapid's recruitment for 2025/26 is currently closed. The team recruits members for CAD modelling, printer repair, and 3D printing services, offering mentorship and hands-on experience with exotic materials and original projects."
     },
     {
       "name": "Rocket",
@@ -296,7 +287,7 @@
       "timeline": "Fall (September)",
       "roles": [],
       "application_link": "",
-      "summary": "UBC Rover's recruitment is currently closed. The team conducts its main recruitment cycle every Fall in September, so interested students should follow their social media for announcements about the next opening."
+      "summary": "UBC Rover's recruitment is currently closed. They conduct their main recruitment cycle every Fall in September, so prospective members should follow their social media for announcements when applications reopen."
     },
     {
       "name": "Sailbot",
@@ -322,7 +313,7 @@
       "recruitment_url": "https://www.ubcseismic.com/join-the-team",
       "status": "closed",
       "status_detail": "The UBC Seismic Team recruitment for the 2025-2026 year is closed.",
-      "timeline": "2025-2026 year",
+      "timeline": "2025-2026 season",
       "roles": [
         "Design & Analysis",
         "Architecture & 3D Modelling",
@@ -333,7 +324,7 @@
         "Material Testing"
       ],
       "application_link": "",
-      "summary": "UBC Seismic's recruitment for the 2025-2026 year is currently closed. Interested students should check back when the next recruitment cycle opens for opportunities in structural design, architecture, construction, and support roles."
+      "summary": "UBC Seismic's recruitment for the 2025-2026 year is currently closed. Interested students should check back when applications reopen for future recruitment cycles."
     },
     {
       "name": "Smart City",
@@ -406,7 +397,7 @@
       "timeline": "September",
       "roles": [],
       "application_link": "",
-      "summary": "SUBC recruitment is currently closed as of September 21, 2025. Interested candidates should check back for the next recruitment cycle or contact the team directly for more information."
+      "summary": "SUBC recruitment has closed as of September 21, 2025. Check back for future recruitment cycles or contact the team directly for information on next application period."
     },
     {
       "name": "Supermileage",
@@ -460,11 +451,11 @@
       "homepage": "https://ubcthunderbikes.com/index.html",
       "recruitment_url": "https://linktr.ee/ubc_thunderbikes",
       "status": "open",
-      "status_detail": "UBC Thunderbikes Application Form 2025-26 listed on recruitment page",
-      "timeline": "2025-26 academic year",
+      "status_detail": "UBC Thunderbikes Application Form 2025-26 link provided",
+      "timeline": "2025-26",
       "roles": [],
       "application_link": "https://forms.gle/mYPG9eaxKw8P6Hjn6",
-      "summary": "UBC Thunderbikes, an electric motorcycle engineering design team, is actively recruiting for the 2025-26 season. Interested students can apply through their Google Form application link."
+      "summary": "UBC Thunderbikes, an electric motorcycle engineering design team, is actively recruiting for the 2025-26 academic year. Interested students can apply through their Google Form application link."
     },
     {
       "name": "Thunderbird Aerospace",
@@ -489,11 +480,11 @@
       "homepage": "https://www.ubcthunderbots.ca/",
       "recruitment_url": "https://www.ubcthunderbots.ca/recruitment",
       "status": "closed",
-      "status_detail": "2025-26 Applications are NOW closed.",
+      "status_detail": "2025-26 Applications are NOW closed. We thank you for showing your interest in our team.",
       "timeline": "Early September (usually first week(s) of September)",
       "roles": [],
       "application_link": "",
-      "summary": "UBC Thunderbots is currently closed to applications for the 2025-26 cycle. The team recruits annually in early September on a rolling basis, welcoming students from all skill levels and disciplines interested in autonomous soccer-playing robots."
+      "summary": "UBC Thunderbots is currently not accepting applications for the 2025-26 cycle. Recruitment typically opens in early September on a rolling basis, with the team welcoming all skill levels interested in robotics, engineering, and autonomous soccer-playing robots."
     },
     {
       "name": "Uncrewed Aircraft System",
@@ -509,7 +500,7 @@
       "timeline": "Applications open each September and January",
       "roles": [],
       "application_link": "",
-      "summary": "UBC Uncrewed Aircraft System team is currently closed to applications. They welcome engineers, makers, and storytellers to join; applications reopen in September and January each year."
+      "summary": "UBC Uncrewed Aircraft System's recruitment is currently closed. Applications reopen each September and January for engineers, makers, and storytellers interested in building unmanned aircraft systems."
     },
     {
       "name": "Volcan",
