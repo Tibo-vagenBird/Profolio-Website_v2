@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-09-06T14:48:37Z",
+  "generated_at": "2026-09-13T15:28:56Z",
   "model": "claude-haiku-4-5-20251001",
   "teams": [
     {
@@ -9,12 +9,12 @@
       ],
       "homepage": "https://www.ubcaerodesign.com/",
       "recruitment_url": "https://ubcaerodesign.com/recruitment#process",
-      "status": "open",
-      "status_detail": "Applications are Now Open. Submit yours by September 14 — offers are released on a rolling basis.",
-      "timeline": "Mid-September (deadline September 14)",
+      "status": "unknown",
+      "status_detail": "",
+      "timeline": "Mid-September",
       "roles": [],
       "application_link": "https://forms.gle/ZCQpkJNADqwDm7jd7",
-      "summary": "UBC AeroDesign is currently recruiting new members with applications open until September 14. Offers are released on a rolling basis, so early applications are encouraged."
+      "summary": "UBC AeroDesign recruits in mid-September. The recruitment page structure is visible but specific role details and application status are not provided in the scraped content."
     },
     {
       "name": "AgroBot",
@@ -24,28 +24,28 @@
         "Sustainability"
       ],
       "homepage": "https://ubcagrobot.com/",
-      "recruitment_url": "https://ubcagrobot.com/#/recruitment",
-      "status": "closed",
-      "status_detail": "Applications for the team are now closed, stay tuned for updates in early May!",
+      "recruitment_url": "https://ubcagrobot.com/recruitment",
+      "status": "open",
+      "status_detail": "Applications are open right now!",
       "timeline": "January, May, September",
       "roles": [
-        "Applied AI",
-        "Chassis/Powertrain",
         "Electrical",
-        "System Architecture",
+        "Applied AI",
         "Mechatronics",
+        "Chassis/Power Train",
         "Navigation",
+        "System Architecture",
         "Automation",
         "Plants",
         "Structure",
-        "Web Development",
+        "Web Dev",
         "Agricultural Research",
         "Finance",
         "Marketing",
         "Outreach"
       ],
-      "application_link": "",
-      "summary": "AgroBot recruitment is currently closed, but applications will reopen in early May. The team recruits across multiple cycles throughout the year for various engineering and administrative roles spanning robotics, AI, sustainability, and agricultural technology."
+      "application_link": "https://docs.google.com/forms/d/e/1FAIpQLSe8e8fSpGi4zjgt4dQtpgwgpeIF6I8e-85_scdc6rLb6sUBGA/viewform?usp=publish-editor",
+      "summary": "AgroBot is actively recruiting for multiple subteams focused on sustainable agriculture robotics and agroponics systems. Prospective members should attend an info session and apply through the provided Google Form."
     },
     {
       "name": "Baja",
@@ -53,13 +53,13 @@
         "Automotive"
       ],
       "homepage": "https://www.ubcbaja.com/",
-      "recruitment_url": "https://docs.google.com/forms/d/1uwprH7p1IeANRPOcad82KHAyZsBJ2DHNv0ZHoklafa0/edit?pli=1",
+      "recruitment_url": "",
       "status": "unknown",
-      "status_detail": "",
+      "status_detail": "Recruitment page data not available this run.",
       "timeline": "September",
       "roles": [],
-      "application_link": "https://docs.google.com/forms/d/1uwprH7p1IeANRPOcad82KHAyZsBJ2DHNv0ZHoklafa0/edit?pli=1",
-      "summary": "UBC Baja's recruitment form requires Google account authentication to view, so the specific roles and current status cannot be determined from the scraped content. Recruitment is expected around September based on directory hints."
+      "application_link": "",
+      "summary": "Recruitment page data not available this run."
     },
     {
       "name": "Biological Internet of Things",
@@ -78,7 +78,7 @@
         "Beer R&D and Admin"
       ],
       "application_link": "https://docs.google.com/forms/d/e/1FAIpQLSf9-Eg3rsNIJ4pGP_7Mc5aur1bwH9yVwSBT07wGLeT9BNS5yg/viewform?usp=preview",
-      "summary": "Biological Internet of Things is actively recruiting for the 2026/27 cycle with positions in ChemE Cube and Beer R&D and Admin. Interested applicants can apply through the provided Google Forms."
+      "summary": "Biological Internet of Things is currently accepting applications for the 2026/27 cycle with two main positions available: ChemE Cube and Beer R&D and Admin. Interested students can apply through the provided Google Form links on their recruitment page."
     },
     {
       "name": "Biomedical Engineering Student Team",
@@ -153,7 +153,7 @@
       "timeline": "August 17 – September 15, 2026",
       "roles": [],
       "application_link": "https://forms.gle/dVZ6PhkAqQvXAaeXA",
-      "summary": "Concrete Canoe is actively recruiting for their 2026 team with applications open from mid-August through mid-September. Interested students can apply via their Google Form or find the team at Imagine Day."
+      "summary": "UBC Concrete Canoe is actively recruiting team members with applications open from August 17th through September 15th, 2026. Interested students can apply via their Google Form or find the team at Imagine Day."
     },
     {
       "name": "Concrete Toboggan",
@@ -178,26 +178,25 @@
       "homepage": "https://www.ubcformulaelectric.com",
       "recruitment_url": "https://www.ubcformulaelectric.com/team-3",
       "status": "open",
-      "status_detail": "\"We're Hiring\" and \"Join Us!\" with active application forms for all teams",
+      "status_detail": "Page contains 'Join Us!' heading and multiple 'Apply to the [Team] Team' calls-to-action with active Google Forms links",
       "timeline": "",
       "roles": [
-        "Mechanical Engineer",
-        "Aerodynamics Engineer",
-        "Battery Engineer",
-        "Drivetrain Engineer",
-        "Chassis Engineer",
-        "Suspension Engineer",
-        "Electrical Engineer",
-        "Power Electronics Engineer",
-        "Low Voltage Control Engineer",
-        "High Voltage Battery Electronics Engineer",
-        "Systems Integration Engineer",
-        "Software Engineer",
-        "Embedded Firmware Engineer",
-        "Battery Management Engineer",
-        "Data Acquisition Engineer",
-        "Vehicle Dynamics Engineer",
-        "Business Manager",
+        "Mechanical Team Member",
+        "Electrical Team Member",
+        "Software Team Member",
+        "Business Team Member",
+        "Aerodynamics Specialist",
+        "Battery Specialist",
+        "Drivetrain Specialist",
+        "Chassis Specialist",
+        "Suspension Specialist",
+        "Low Voltage Control Specialist",
+        "High Voltage Battery Electronics Specialist",
+        "Systems Integration Specialist",
+        "Embedded Firmware Developer",
+        "Battery Management Specialist",
+        "Data Acquisition Specialist",
+        "Vehicle Dynamics Specialist",
         "Accountant",
         "Graphic Designer",
         "Videographer",
@@ -205,7 +204,7 @@
         "Sponsorship Manager"
       ],
       "application_link": "https://docs.google.com/forms/d/e/1FAIpQLSdkajeMkesY5sninAOndz4IwLPDgznvLSdLrrO6e6-yNEP5wQ/viewform",
-      "summary": "Formula Electric is actively recruiting for Mechanical, Electrical, Software, and Business teams to build their electric race car. Interested students can apply through dedicated forms for their preferred team."
+      "summary": "UBC Formula Electric is actively recruiting across Mechanical, Electrical, Software, and Business teams for their electric racing vehicle competition. Apply directly through the team-specific Google Forms on their recruitment page."
     },
     {
       "name": "Formula UBC",
@@ -215,11 +214,11 @@
       "homepage": "https://www.formulaubc.com/",
       "recruitment_url": "https://docs.google.com/forms/d/e/1FAIpQLSf5-sQDykMZ3r3ECrLudq7XuxT2zs22YaRufaycIOveHpjKKQ/viewform?usp=header",
       "status": "open",
-      "status_detail": "Deadline to apply is Friday, September 18th, 2026 at 11:59 PM (PDT)",
+      "status_detail": "The deadline to apply is Friday, September 18th, 2026 at 11:59 PM (PDT)",
       "timeline": "Mid-September 2026",
       "roles": [],
       "application_link": "https://docs.google.com/forms/d/e/1FAIpQLSf5-sQDykMZ3r3ECrLudq7XuxT2zs22YaRufaycIOveHpjKKQ/viewform?usp=header",
-      "summary": "Formula UBC is actively recruiting for the 2026/2027 season with applications due September 18th, 2026. Prospective members are encouraged to attend info sessions on September 10th or 16th, and all automotive design teams are hosting a Women In Motorsports Night on September 15th."
+      "summary": "Formula UBC is actively recruiting for the 2026/2027 season with applications due September 18th, 2026. Info sessions are held on September 10th and 16th, with a Women in Motorsports Night event on September 15th."
     },
     {
       "name": "Mars Colony",
@@ -227,13 +226,13 @@
         "Chemical & Biomedical"
       ],
       "homepage": "https://ubcmarscolony.com/",
-      "recruitment_url": "",
+      "recruitment_url": "https://forms.gle/RgRZqEqwXWYuBBJM9",
       "status": "unknown",
-      "status_detail": "Recruitment page data not available this run.",
-      "timeline": "August - end of 2nd week of September, last week",
+      "status_detail": "",
+      "timeline": "August - end of 2nd week of September",
       "roles": [],
-      "application_link": "",
-      "summary": "Recruitment page data not available this run."
+      "application_link": "https://forms.gle/RgRZqEqwXWYuBBJM9",
+      "summary": "Mars Colony is recruiting for Chemical & Biomedical roles. The recruitment period runs from August through the end of the second week of September, with applications accepted via Google Form."
     },
     {
       "name": "Open Robotics",
@@ -244,14 +243,14 @@
       "homepage": "https://openrobotics.ca/",
       "recruitment_url": "https://openrobotics.ca/join",
       "status": "open",
-      "status_detail": "Page displays 'Open Positions' and 'Apply Now' buttons with active application links",
+      "status_detail": "\"Open Positions\" section with \"Apply Now\" buttons and general application available",
       "timeline": "September and first half of January",
       "roles": [
         "General Application",
         "Haptic Exoskeleton and Teleoperated Arm Project"
       ],
       "application_link": "https://forms.gle/Z6C8NTX9XL6owHar6",
-      "summary": "Open Robotics is actively recruiting for multiple positions including a general application track and specific project roles. Applications are currently being accepted through their online forms."
+      "summary": "Open Robotics is actively recruiting for their team with open positions available for general applications and specific project roles. Applications are accepted during September and the first half of January."
     },
     {
       "name": "Orbit",
@@ -262,7 +261,7 @@
       "homepage": "http://ubcorbit.com/",
       "recruitment_url": "https://www.ubcorbit.com/joinus",
       "status": "open",
-      "status_detail": "Applications are officially open. Recruitment for UBC Orbit is now open across our engineering subsystems.",
+      "status_detail": "Recruitment for UBC Orbit is now open across our engineering subsystems.",
       "timeline": "Winter - January 15, 2025",
       "roles": [
         "Admin Lead",
@@ -278,7 +277,7 @@
         "Structure"
       ],
       "application_link": "https://docs.google.com/forms/d/e/1FAIpQLSdHqglWMx5xpFFCtf8Tkl3q9vlhY5wDIDRLySIR-AVogFQr7Q/viewform",
-      "summary": "UBC Orbit is actively recruiting across all engineering subsystems including aerospace and computer disciplines. Applications are open now with positions available in technical subsystems and administrative support roles."
+      "summary": "UBC Orbit satellite design team is actively recruiting across multiple engineering subsystems and administrative roles. Applications are now open with positions available in aerospace and computer engineering disciplines."
     },
     {
       "name": "Rapid",
@@ -289,18 +288,18 @@
       ],
       "homepage": "https://ubc-rapid.com/",
       "recruitment_url": "https://ubc-rapid.com/#/join-us",
-      "status": "closed",
-      "status_detail": "The applications for 2025/26 are now closed",
-      "timeline": "September 17",
+      "status": "open",
+      "status_detail": "Applications for 2026/27 are now open!",
+      "timeline": "2026/27 cycle; interviews on rolling basis",
       "roles": [
         "CAD Modelling",
+        "3D Printing",
         "Printer Repair",
-        "3D Printing Orders",
-        "Service Sub-teams",
-        "Project Sub-teams"
+        "Service Sub-team Member",
+        "Project Sub-team Member"
       ],
       "application_link": "",
-      "summary": "UBC Rapid is currently not accepting applications for the 2025/26 cycle. They recruit members to work on CAD modelling, 3D printing, and printer repair, with opportunities to join service or project sub-teams after completing workshops."
+      "summary": "UBC Rapid is actively recruiting members for their 2026/27 cycle to work on CAD modelling, 3D printing services, and printer repair. All skill levels are welcome; new members will attend workshops to learn prototyping and 3D printing basics before contributing to service or project sub-teams."
     },
     {
       "name": "Rocket",
@@ -308,13 +307,13 @@
         "Aerospace"
       ],
       "homepage": "http://www.ubcrocket.com/",
-      "recruitment_url": "",
+      "recruitment_url": "https://docs.google.com/forms/d/e/1FAIpQLScAX7_9P3lt8KS7vIDQfg7IIx_CaXztz3CBwyO1DO3ND2z4ag/viewform?usp=dialog",
       "status": "unknown",
-      "status_detail": "Recruitment page data not available this run.",
-      "timeline": "August/September\n",
+      "status_detail": "",
+      "timeline": "August/September",
       "roles": [],
-      "application_link": "",
-      "summary": "Recruitment page data not available this run."
+      "application_link": "https://docs.google.com/forms/d/e/1FAIpQLScAX7_9P3lt8KS7vIDQfg7IIx_CaXztz3CBwyO1DO3ND2z4ag/viewform?usp=dialog",
+      "summary": "UBC Rocket's recruitment form is behind a Google sign-in wall, so the actual application content and status cannot be determined from the scraped page. Recruitment typically occurs in August/September."
     },
     {
       "name": "Rover",
@@ -322,13 +321,13 @@
         "Robotics"
       ],
       "homepage": "https://ubcrover.com/",
-      "recruitment_url": "https://www.ubcrover.com/join.html",
-      "status": "closed",
-      "status_detail": "Recruitment Status: CLOSED",
-      "timeline": "Fall (September)",
+      "recruitment_url": "https://docs.google.com/forms/d/e/1FAIpQLScKwPUzilAh6Iyq0v1xhxPfeMoywmIl6XQo5ipadU_MnVOm8Q/viewform",
+      "status": "unknown",
+      "status_detail": "",
+      "timeline": "January, late August-early September, end of September",
       "roles": [],
-      "application_link": "",
-      "summary": "UBC Rover's recruitment is currently closed. Their main recruitment cycle occurs every Fall in September, so interested students should follow their social media for announcements about the next recruitment period."
+      "application_link": "https://docs.google.com/forms/d/e/1FAIpQLScKwPUzilAh6Iyq0v1xhxPfeMoywmIl6XQo5ipadU_MnVOm8Q/viewform",
+      "summary": "UBC Rover recruitment form is accessible, but the actual form content is not visible in the scraped page (only the Google sign-in screen appears). Based on directory hints, recruitment occurs in January and late August-early September."
     },
     {
       "name": "Sailbot",
@@ -365,7 +364,7 @@
         "Material Testing"
       ],
       "application_link": "https://docs.google.com/forms/d/e/1FAIpQLScy_Kl6plOzxCdaIllmY8p-RGq5Yjq-90izOkLXPlz3w36fhA/viewform",
-      "summary": "UBC Seismic is actively recruiting for the 2026-2027 season with applications due September 12th. Students can join one of three main sub-teams (Design & Analysis, Architecture & 3D Modelling, or Construction & Drafting) or take on additional roles in marketing, geotechnical work, finance, or material testing."
+      "summary": "UBC Seismic is actively recruiting for the 2026-2027 year with a deadline of September 12th. Students can apply to one of three main sub-teams (Design & Analysis, Architecture & 3D Modelling, or Construction & Drafting) or optional roles including Marketing, Geotechnical, Finance, and Material Testing."
     },
     {
       "name": "Smart City",
@@ -433,12 +432,12 @@
       ],
       "homepage": "https://subc.ca/",
       "recruitment_url": "https://subc.ca/recruitment",
-      "status": "closed",
-      "status_detail": "Recruitment closed on Sept 21, 2025",
+      "status": "open",
+      "status_detail": "Recruitment is now open! Apply by 11:59pm PDT, Sept 20, 2026",
       "timeline": "September",
       "roles": [],
-      "application_link": "",
-      "summary": "SUBC (UBC Submarine) recruitment has closed as of September 21, 2025. Interested students should check back for the next recruitment cycle."
+      "application_link": "https://docs.google.com/forms/d/e/1FAIpQLSd-2bQ5Wkhqi109--T8V2A8bZdYN3crLyhYocfN2oBxD3bD9w/viewform",
+      "summary": "SUBC (submarine design team) is actively recruiting for their watercraft projects. Applications are open until September 20, 2026 at 11:59pm PDT."
     },
     {
       "name": "Supermileage",
@@ -448,11 +447,11 @@
       "homepage": "http://www.supermileage.ca/",
       "recruitment_url": "https://www.supermileage.ca/recruit.html",
       "status": "open",
-      "status_detail": "Applications are open from August 29th to September 18th",
-      "timeline": "August 29th to September 18th",
+      "status_detail": "Page presents active application process with steps: check divisions, fill application form, interview",
+      "timeline": "",
       "roles": [],
       "application_link": "https://docs.google.com/forms/d/e/1FAIpQLSdQLK8xjKJoZOEovQBvFXWPMSo9zDRGSdRxSlVOaEsegcvmHw/viewform?usp=header",
-      "summary": "UBC Supermileage is actively recruiting for their automotive design team through September 18th. Applicants should complete their application form and participate in interviews; the team values passion and dedication over technical expertise."
+      "summary": "UBC Supermileage is actively recruiting for their automotive design team. Interested students should explore their divisions, complete the application form, and attend interviews."
     },
     {
       "name": "Sustaingineering",
@@ -475,13 +474,19 @@
         "Sustainability"
       ],
       "homepage": "https://www.thirdquadrantdesign.com/",
-      "recruitment_url": "",
-      "status": "unknown",
-      "status_detail": "Recruitment page data not available this run.",
-      "timeline": "January, early to late September",
-      "roles": [],
-      "application_link": "",
-      "summary": "Recruitment page data not available this run."
+      "recruitment_url": "https://tqd-hiring-portal.vercel.app/",
+      "status": "open",
+      "status_detail": "CLOSES WEDNESDAY, SEPT 16TH, 11:59PM",
+      "timeline": "September (2026/27 cycle)",
+      "roles": [
+        "Team Lead",
+        "Architecture",
+        "Engineering",
+        "Discovery",
+        "Marketing/Outreach"
+      ],
+      "application_link": "https://tqd-hiring-portal.vercel.app/#apply",
+      "summary": "Third Quadrant Design is actively recruiting for their 2026/27 cycle with applications closing September 16th at 11:59 PM. They seek multidisciplinary team members interested in sustainable, carbon-negative building design."
     },
     {
       "name": "Thunderbikes",
@@ -492,11 +497,11 @@
       "homepage": "https://ubcthunderbikes.com/index.html",
       "recruitment_url": "https://linktr.ee/ubc_thunderbikes",
       "status": "open",
-      "status_detail": "UBC Thunderbikes Application Form 2025-26 link provided",
-      "timeline": "2025-26",
+      "status_detail": "UBC Thunderbikes Application Form 2025-26 listed as active link",
+      "timeline": "2025-26 academic year",
       "roles": [],
       "application_link": "https://forms.gle/mYPG9eaxKw8P6Hjn6",
-      "summary": "UBC Thunderbikes, the university's electric motorcycle engineering design team, is actively recruiting for the 2025-26 academic year. Interested students can apply through their online application form."
+      "summary": "UBC Thunderbikes, an electric motorcycle engineering design team, is actively recruiting for the 2025-26 academic year. Interested students can apply through their online application form."
     },
     {
       "name": "Thunderbird Aerospace",
@@ -522,10 +527,10 @@
       "recruitment_url": "https://www.ubcthunderbots.ca/recruitment",
       "status": "open",
       "status_detail": "Applications to join the team for the 2026/27 season are now OPEN! Deadline: September 16 at 11:59 PM",
-      "timeline": "Early September (applications usually open first week(s) of September, rolling basis)",
+      "timeline": "September 16 deadline for 2026/27 season",
       "roles": [],
       "application_link": "https://forms.gle/JrPn8tY6pfcdV3W46",
-      "summary": "UBC Thunderbots is actively recruiting for the 2026/27 season with applications open until September 16. They welcome students of all skill levels and disciplines who are dedicated and eager to learn robotics, with meetings once weekly and Saturdays."
+      "summary": "UBC Thunderbots is actively recruiting for the 2026/27 season with applications open until September 16 at 11:59 PM. The team welcomes students of all skill levels and disciplines interested in building autonomous soccer-playing robots for RoboCup competition."
     },
     {
       "name": "Uncrewed Aircraft System",
@@ -547,14 +552,14 @@
         "Admin"
       ],
       "application_link": "https://docs.google.com/forms/d/e/1FAIpQLScn9fHR1kOsewKViBPyK3J3aFdyU-oTFWPIGSILDKatndy8fg/viewform?usp=dialog",
-      "summary": "UBC Uncrewed Aircraft System is actively recruiting engineers, makers, and storytellers for their fall recruitment cycle. Applications are open until September 16 and close, with the first meeting on September 26."
+      "summary": "UBC Uncrewed Aircraft System is actively recruiting engineers, makers, and storytellers for September 2024 recruitment cycle, with applications closing September 16. The team is looking for members across Aircraft, Payload, Electrical, Software, and Admin sub-teams to build autonomous aircraft for competition."
     },
     {
       "name": "Volcan",
       "types": [
         "Civil & Materials"
       ],
-      "homepage": "https://www.ubcvolcan.com/",
+      "homepage": "http://instagram.com/ubcvolcan/",
       "recruitment_url": "",
       "status": "unknown",
       "status_detail": "Recruitment page data not available this run.",
